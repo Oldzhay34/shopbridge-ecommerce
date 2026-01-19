@@ -1,0 +1,82 @@
+body {
+    background: #f5f5f5;
+}
+
+#orders-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.order-card {
+    background: white;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.08);
+    cursor: pointer;
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.order-status {
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.products {
+    margin-top: 15px;
+}
+
+.product-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.product-row img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.ship-details {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e5e7eb;
+    display: none;
+}
+
+.return-btn {
+    margin-top: 6px;
+    background: #d32f2f;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.return-btn {
+    background: #c62828;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.return-btn:hover {
+    background: #a71d1d;
+}
+
+.return-label {
+    color: red;
+    font-weight: bold;
+    margin-left: 10px;
+}

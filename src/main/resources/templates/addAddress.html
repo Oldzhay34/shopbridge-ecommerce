@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Adres Ekle</title>
+
+    <link rel="stylesheet" href="/css/addAddress.css">
+    <link rel="stylesheet" href="/css/header.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <a class="logo" href="/">Shop Bridge</a>
+</header>
+
+<main class="address-container">
+
+    <h2>Adres Bilgileri</h2>
+
+    <form id="addressForm">
+
+        <input id="country" placeholder="Country" required>
+        <input id="province" placeholder="Province" required>
+        <input id="district" placeholder="District" required>
+        <input id="neighborhood" placeholder="Neighborhood" required>
+        <input id="street" placeholder="Street" required>
+
+        <input id="houseNumber" type="number" placeholder="House Number" required>
+        <input id="apartmentNumber" type="number" placeholder="Apartment Number" required>
+
+        <button type="submit">Save Address & Continue</button>
+
+    </form>
+
+</main>
+
+
+
+<script src="/js/auth.js"></script>
+<script src="/js/addAddress.js"></script>
+</body>
+</html>

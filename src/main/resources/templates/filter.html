@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shop Bridge</title>
+    <link rel="stylesheet" href="/css/filter.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <a class="logo" href="#" id="logoLink">Shop Bridge</a>
+
+
+    <nav class="icon-group">
+        <a id="orders" class="icon-link" href="/orders" title="Orders">
+            <i class="fa-solid fa-hand-holding-dollar"></i>
+        </a>
+
+        <a id="allOrders" class="icon-link" href="/allOrders" title="All Orders">
+            <i class="fa-solid fa-plane"></i>
+        </a>
+
+        <a id="allReturns" class="icon-link" href="/allReturns" title="Returns">
+            <i class="fa-solid fa-x"></i>
+        </a>
+
+        <a id="addProduct" class="icon-link" href="/addProduct" title="Add Product">
+            <i class="fa-solid fa-plus"></i>
+        </a>
+
+        <a id="cart" class="icon-link" href="/cart" title="Cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+
+        <a id="profile" class="icon-link" href="/profile" title="Profile">
+            <i class="fa-regular fa-user"></i>
+        </a>
+
+        <a id="logout" class="icon-link" href="/logout" title="Logout">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+        </a>
+    </nav>
+</header>
+
+<main>
+    <div class="page-layout">
+
+        <!-- ❌ action="/" kaldırıldı -->
+        <form class="filter-container" id="filterForm">
+
+            <!-- Sort -->
+            <div class="filter-item">
+                <label for="sortPrice">Sort By Price</label>
+                <select name="sort" id="sortPrice" class="filter-select">
+                    <option value="">Choose</option>
+                    <option value="asc">Ascending</option>
+                    <option value="desc">Descending</option>
+                </select>
+            </div>
+
+            <!-- Price range -->
+            <div class="filter-item">
+                <label>Price Interval</label>
+                <div class="filter-range">
+                    <input type="number" name="minPrice" id="minPrice" placeholder="Min" class="filter-input">
+                    <span class="range-separator">-</span>
+                    <input type="number" name="maxPrice" id="maxPrice" placeholder="Max" class="filter-input">
+                </div>
+            </div>
+
+            <!-- Category -->
+            <div class="filter-item">
+                <label for="category">Category</label>
+                <select name="category" id="category" class="filter-select" data-selected-value=""></select>
+            </div>
+
+            <button type="submit" class="filter-submit">Apply Filters</button>
+        </form>
+
+        <!-- Ürünlerin listelendiği bölüm -->
+        <section class="products-container"></section>
+
+    </div>
+</main>
+
+<script src="/js/auth.js"></script>
+<script src="/js/filter.js"></script>
+</body>
+</html>

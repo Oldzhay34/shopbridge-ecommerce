@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ürün İadesi</title>
+    <link rel="stylesheet" href="/css/returnstyles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+      <a class="logo" href="#" id="logoLink">Shop Bridge</a>
+
+
+      <nav class="icon-group">
+      <a id="orders" class="icon-link" href="/orders" title="Orders" aria-label="Orders">
+          <i class="fa-solid fa-hand-holding-dollar"></i>
+      </a>
+      <a id="cart" class="icon-link" href="/cart" title="Profil" aria-label="Profil">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </a>
+
+      <a id="profile" class="icon-link" href="/profile" title="Sepet" aria-label="Sepet">
+        <i class="fa-regular fa-user"></i>
+      </a>
+
+      <a id="logout" class="icon-link" href="/logout" title="Çıkış" aria-label="Çıkış">
+        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+      </a>
+    </nav>
+  </header>
+
+<main>
+    <div class="return-container">
+        <h2>Return Product</h2>
+
+        <form method="POST" class="return-form">
+            <label for="reason">Return Reason</label>
+            <textarea id="reason" name="reason" required placeholder="Type your return reason..."></textarea>
+
+            <button type="submit" class="submit-btn">Send</button>
+        </form>
+    </div>
+</main>
+
+  <script src="/js/auth.js"></script>
+  <script src="/js/return.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil</title>
+  <link rel="stylesheet" href="/css/profilestyles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Sabit Header -->
+  <header>
+    <a class="logo" href="#" id="logoLink">Shop Bridge</a>
+
+
+    <nav class="icon-group">
+      <a class="icon-link" href="/orders"><i class="fa-solid fa-hand-holding-dollar"></i></a>
+      <a class="icon-link" href="/cart"><i class="fa-solid fa-cart-shopping"></i></a>
+      <a class="icon-link" href="/profile"><i class="fa-regular fa-user"></i></a>
+      <a class="icon-link" href="/logout"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+    </nav>
+  </header>
+
+  <main class="profile-container">
+
+    <form id="profileForm" class="profile-card">
+
+      <h2 class="profile-title">Profil Bilgileri</h2>
+
+      <div class="profile-field">
+        <label>Ad Soyad:</label>
+        <input id="fullName" name="fullName" type="text">
+      </div>
+
+      <div class="profile-field">
+        <label>Email:</label>
+        <input id="email" name="email" type="email" readonly>
+      </div>
+
+      <div class="profile-field">
+        <label>Doğum Tarihi:</label>
+        <input id="birthday" name="birthday" type="date">
+      </div>
+
+      <div class="profile-field">
+        <label>Cinsiyet:</label>
+        <select id="sex" name="sex">
+          <option value="M">Erkek</option>
+          <option value="F">Kadın</option>
+        </select>
+      </div>
+
+      <button class="save-btn" type="submit">Kaydet</button>
+
+    </form>
+
+  </main>
+
+  <script src="/js/auth.js"></script>
+  <script src="/js/profile.js"></script>
+</body>
+</html>

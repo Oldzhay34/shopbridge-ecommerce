@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Product Details</title>
+  <link rel="stylesheet" href="/css/header.css">
+  <link rel="stylesheet" href="/css/productstyles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#" id="logoLink">Shop Bridge</a>
+
+  <nav class="icon-group">
+    <a class="icon-link" href="/orders"><i class="fa-solid fa-hand-holding-dollar"></i></a>
+    <a class="icon-link" id="addProduct" href="/addProduct"><i class="fa-solid fa-plus"></i></a>
+    <a class="icon-link" href="/cart"><i class="fa-solid fa-cart-shopping"></i></a>
+    <a class="icon-link" href="/profile"><i class="fa-regular fa-user"></i></a>
+    <a class="icon-link" href="/logout"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+  </nav>
+</header>
+
+<main class="product-layout">
+  <!-- SOL TARAF -->
+  <div id="product-info" class="left-box"></div>
+
+  <!-- SAĞ TARAF -->
+  <div id="product-media" class="right-box"></div>
+</main>
+
+<div class="action-buttons">
+  <button class="btn btn-green" id="add-to-cart">Sepete Ekle</button>
+  <button class="btn btn-blue" id="stock-inc">Stok +</button>
+  <button class="btn btn-red" id="stock-dec">Stok -</button>
+</div>
+
+<script src="/js/auth.js"></script>
+<script src="/js/product.js"></script>
+</body>
+</html>

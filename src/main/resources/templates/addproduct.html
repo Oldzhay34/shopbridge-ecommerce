@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ürün Ekle / Güncelle</title>
+
+    <link rel="stylesheet" href="/css/addproductstyles.css">
+    <link rel="stylesheet" href="/css/header.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <a class="logo" href="#" id="logoLink">Shop Bridge</a>
+
+    <nav class="icon-group">
+
+        <!-- ADMIN ICONS -->
+        <a id="adminProducts" class="icon-link" href="/adminProducts" title="Products">
+            <i class="fa-solid fa-box"></i>
+        </a>
+
+        <a id="allOrders" class="icon-link" href="/allOrders" title="All Orders">
+            <i class="fa-solid fa-plane"></i>
+        </a>
+
+        <a id="allReturns" class="icon-link" href="/allReturns" title="All Returns">
+            <i class="fa-solid fa-x"></i>
+        </a>
+
+        <a id="addProduct" class="icon-link" href="/addProduct" title="Add Product">
+            <i class="fa-solid fa-plus"></i>
+        </a>
+
+        <!-- LOGOUT -->
+        <a id="logout" class="icon-link" href="/logout" title="Logout">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+        </a>
+
+    </nav>
+</header>
+
+
+<div class="add-container">
+    <h2>Add / Update Product</h2>
+
+    <form id="productForm" enctype="multipart/form-data">
+
+        <label>Product Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label>Description</label>
+        <textarea id="description" name="description" required></textarea>
+
+        <label>Price</label>
+        <input type="number" id="price" name="price" step="0.01" required>
+
+        <label>Stock</label>
+        <input type="number" id="stock" name="stock" required>
+
+        <label>Product Image</label>
+        <input type="file" id="image" name="image" accept="image/*">
+
+        <label>Category</label>
+        <select id="category" name="category" required>
+            <option value="">Select category</option>
+            <option value="electronics">Electronics</option>
+            <option value="gaming">Gaming</option>
+            <option value="fashion">Fashion</option>
+            <option value="computers">Computers</option>
+        </select>
+
+        <button type="submit" class="submit-btn">Add</button>
+    </form>
+</div>
+
+<script src="/js/auth.js"></script>
+<script src="/js/addproduct.js"></script>
+</body>
+</html>
